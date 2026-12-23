@@ -6,7 +6,7 @@
 <title>Florida Mom of 8</title>
 <meta name="description" content="Grace, a Florida mom of 8: faith, big-family life, TikTok live tips, merch and printables.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Fredoka:wght@600&family=Pacifico&family=DM+Sans:wght@400;500;700&display=swap">
 <style>
 :root{
   /* Florida coast: deep ocean, hibiscus pink, sea-glass, sand. Link-in-bio column that widens into sections. */
@@ -204,6 +204,19 @@ footer .glory span{color:var(--hibiscus)}
 .zoo .btn.pink{box-shadow:4px 4px 0 var(--ocean)}
 .zoo small{display:block;color:#5a4a1e;font-size:13px;margin-top:12px}
 @media (max-width:720px){ .zoo-in{grid-template-columns:1fr;text-align:center} .zoo img{max-width:340px;margin:0 auto;display:block} .zoo ul{text-align:left;display:inline-block} }
+/* Room Rescue announcement */
+.rescue{background:linear-gradient(165deg,#ffe27a,#ffc9da 60%,#ffb0cd);color:#231133;padding:46px 0 50px;overflow:hidden}
+.rescue-in{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.rescue .burst{background:#e8175d}
+.rescue .name{font:400 clamp(48px,9vw,82px)/1.3 Pacifico,"Brush Script MT",cursive;color:#d3145a;margin:8px 0 2px}
+.rescue h3{font:600 clamp(25px,4vw,34px)/1.15 Fredoka,ui-rounded,system-ui,sans-serif;margin:0 0 12px}
+.rescue p{margin:0 0 20px;font-size:18px;max-width:32em}
+.rescue .btn.pink{background:#e8175d;box-shadow:0 5px 0 #a80d40}
+.rescue small{display:block;margin-top:16px;font-size:14px}
+.rescue-ph{background:#231133;border-radius:36px;padding:11px;width:min(100%,290px);margin:auto;transform:rotate(3deg);box-shadow:0 20px 36px #b8145040}
+.rescue-ph div{background:#fff;border-radius:26px;padding:20px 15px;font:600 16px/1.25 Fredoka,ui-rounded,system-ui,sans-serif}
+.rescue-ph span{display:block;border-radius:12px;padding:11px 13px;margin-top:8px}
+@media (max-width:720px){.rescue-in{grid-template-columns:1fr;text-align:center;gap:32px}.rescue p{margin-left:auto;margin-right:auto}}
 /* wild teaser */
 .wild-bar{display:block;width:100%;border:0;margin:0;padding:0;cursor:pointer;background:#f4b63f;color:var(--ocean);font:inherit;overflow:hidden;position:relative;border-bottom:3px solid var(--ocean)}
 .wild-track{display:flex;width:max-content;animation:wildscroll 28s linear infinite}
@@ -253,6 +266,20 @@ footer .glory span{color:var(--hibiscus)}
 
 <a class="launch-bar adv-bar adv-sale" href="#advent"><span>🎄 NEW: Countdown to Jesus Advent printable, $6 through Cyber Monday</span> <span class="bar-cd" data-cd="bar"></span> <b>Get it →</b></a>
 <a class="launch-bar adv-after" hidden href="https://floridamomof8.printify.me"><span>🎉 THE MERCH IS HERE!</span> <b>Shop now →</b></a>
+
+<section id="room-rescue" class="rescue">
+  <div class="wrap rescue-in">
+    <div>
+      <div class="burst">COMING JANUARY 2027</div>
+      <h2 class="name">Room Rescue</h2>
+      <h3>I'm making an app for live hosts!</h3>
+      <p>It plans your whole live before you start, then sits beside you and keeps it flowing, so you always know what's next. No more wondering what to do or say.</p>
+      <a class="btn pink big" href="https://roomrescue.app">Get on the list →</a>
+      <small>Be the first to know when it's ready!</small>
+    </div>
+    <div class="rescue-ph" aria-hidden="true"><div>Your plan for today<span style="background:#ffd02e">Welcome people in</span><span style="background:#8fe3c0">Share today's goal</span><span style="background:#9fe0f5">Teach what you know</span><span style="background:#d6b5ff">Trivia speed round</span></div></div>
+  </div>
+</section>
 
 <section id="zoo-book" class="zoo">
   <div class="wrap zoo-in">
@@ -359,6 +386,9 @@ footer .glory span{color:var(--hibiscus)}
   </a>
 
   <nav class="links" aria-label="My links">
+    <a class="link star" href="https://roomrescue.app">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21C4 15 2 11.500 2 8a5.300 5.300 0 0 1 10-2.500A5.300 5.300 0 0 1 22 8c0 3.500-2 7-10 13Z"/></svg></span>
+      <span><b>Room Rescue · COMING SOON</b><small>My new app for live hosts. Get on the list!</small></span></a>
     <a class="link star" href="#zoo-book">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M4 21V5M8 7h7"/></svg></span>
       <span><b>NEW BOOK: Locked in a Zoo!</b><small>My picture book, out now on Amazon</small></span></a>
